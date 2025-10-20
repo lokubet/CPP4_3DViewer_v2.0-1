@@ -1,0 +1,799 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QWidget" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1040</width>
+    <height>750</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1040</width>
+    <height>750</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1040</width>
+    <height>750</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>3DViewer_v2.0</string>
+  </property>
+  <widget class="QPushButton" name="pushButton_wheelPlus">
+   <property name="geometry">
+    <rect>
+     <x>73</x>
+     <y>697</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>+</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_Wheel">
+   <property name="geometry">
+    <rect>
+     <x>13</x>
+     <y>697</y>
+     <width>51</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Wheel</string>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_wheelMinus">
+   <property name="geometry">
+    <rect>
+     <x>123</x>
+     <y>697</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>-</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_rigth_move_minus">
+   <property name="geometry">
+    <rect>
+     <x>283</x>
+     <y>647</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>-</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_rigth_move_plus">
+   <property name="geometry">
+    <rect>
+     <x>233</x>
+     <y>647</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>+</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_XTransl">
+   <property name="geometry">
+    <rect>
+     <x>173</x>
+     <y>647</y>
+     <width>51</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>XTransl</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_YTransl">
+   <property name="geometry">
+    <rect>
+     <x>333</x>
+     <y>647</y>
+     <width>61</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>YTransl</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_left_move_minus">
+   <property name="geometry">
+    <rect>
+     <x>443</x>
+     <y>647</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>-</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_left_move_plus">
+   <property name="geometry">
+    <rect>
+     <x>393</x>
+     <y>647</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>+</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_z_move_minus">
+   <property name="geometry">
+    <rect>
+     <x>603</x>
+     <y>647</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>-</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_z_move_plus">
+   <property name="geometry">
+    <rect>
+     <x>553</x>
+     <y>647</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>+</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_ZTransl">
+   <property name="geometry">
+    <rect>
+     <x>493</x>
+     <y>647</y>
+     <width>51</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>ZTransl</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_XRot">
+   <property name="geometry">
+    <rect>
+     <x>173</x>
+     <y>697</y>
+     <width>51</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>XRot</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_Y_rotate_plus">
+   <property name="geometry">
+    <rect>
+     <x>393</x>
+     <y>697</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>+</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_ZRot">
+   <property name="geometry">
+    <rect>
+     <x>493</x>
+     <y>697</y>
+     <width>51</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>ZRot</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_Y_rotate_minus">
+   <property name="geometry">
+    <rect>
+     <x>443</x>
+     <y>697</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>-</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_YRot">
+   <property name="geometry">
+    <rect>
+     <x>333</x>
+     <y>697</y>
+     <width>51</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>YRot</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_Z_rotate_plus">
+   <property name="geometry">
+    <rect>
+     <x>553</x>
+     <y>697</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>+</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_Z_rotate_minus">
+   <property name="geometry">
+    <rect>
+     <x>603</x>
+     <y>697</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>-</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_X_rotate_plus">
+   <property name="geometry">
+    <rect>
+     <x>233</x>
+     <y>697</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>+</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_X_rotate_minus">
+   <property name="geometry">
+    <rect>
+     <x>283</x>
+     <y>697</y>
+     <width>41</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>-</string>
+   </property>
+  </widget>
+  <widget class="QWidget" name="widget" native="true">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>20</y>
+     <width>800</width>
+     <height>600</height>
+    </rect>
+   </property>
+   <widget class="QOpenGLWidget" name="openGLWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>800</width>
+      <height>600</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>800</width>
+      <height>600</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>800</width>
+      <height>600</height>
+     </size>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_edges">
+   <property name="geometry">
+    <rect>
+     <x>830</x>
+     <y>20</y>
+     <width>191</width>
+     <height>131</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>Edges</string>
+   </property>
+   <widget class="QLabel" name="label_edgeColor">
+    <property name="geometry">
+     <rect>
+      <x>18</x>
+      <y>65</y>
+      <width>41</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Color</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_chooseEdgesColor">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>59</y>
+      <width>80</width>
+      <height>32</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Choose</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_edgeThickness">
+    <property name="geometry">
+     <rect>
+      <x>18</x>
+      <y>100</y>
+      <width>71</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Thickness</string>
+    </property>
+   </widget>
+   <widget class="QSpinBox" name="spinBox_edgeThickness">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>97</y>
+      <width>42</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="maximum">
+     <number>10</number>
+    </property>
+   </widget>
+   <widget class="QWidget" name="layoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>30</y>
+      <width>171</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayout_edges">
+     <item row="0" column="0">
+      <widget class="QRadioButton" name="radioButton_solidEdges">
+       <property name="text">
+        <string>Solid</string>
+       </property>
+       <property name="checkable">
+        <bool>true</bool>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QRadioButton" name="radioButton_dashedEdges">
+       <property name="text">
+        <string>Dashed</string>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_vertices">
+   <property name="geometry">
+    <rect>
+     <x>830</x>
+     <y>200</y>
+     <width>191</width>
+     <height>161</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>Vertices</string>
+   </property>
+   <widget class="QLabel" name="label_verticesColor">
+    <property name="geometry">
+     <rect>
+      <x>18</x>
+      <y>90</y>
+      <width>41</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Color</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_chooseVerticesColor">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>84</y>
+      <width>80</width>
+      <height>32</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Choose</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_VerticesSize">
+    <property name="geometry">
+     <rect>
+      <x>18</x>
+      <y>125</y>
+      <width>71</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Size</string>
+    </property>
+   </widget>
+   <widget class="QSpinBox" name="spinBox_verticesSize">
+    <property name="geometry">
+     <rect>
+      <x>120</x>
+      <y>122</y>
+      <width>42</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="maximum">
+     <number>10</number>
+    </property>
+   </widget>
+   <widget class="QWidget" name="layoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>33</y>
+      <width>171</width>
+      <height>44</height>
+     </rect>
+    </property>
+    <layout class="QGridLayout" name="gridLayout_vertices">
+     <item row="0" column="0">
+      <widget class="QRadioButton" name="radioButton_noneVertices">
+       <property name="text">
+        <string>None</string>
+       </property>
+      </widget>
+     </item>
+     <item row="0" column="1">
+      <widget class="QRadioButton" name="radioButton_CircleVertices">
+       <property name="text">
+        <string>Circle</string>
+       </property>
+       <property name="checkable">
+        <bool>true</bool>
+       </property>
+       <property name="checked">
+        <bool>false</bool>
+       </property>
+      </widget>
+     </item>
+     <item row="1" column="0">
+      <widget class="QRadioButton" name="radioButton_SquareVertices">
+       <property name="text">
+        <string>Square</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="label_background">
+   <property name="geometry">
+    <rect>
+     <x>840</x>
+     <y>407</y>
+     <width>81</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Background</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_chooseBackground">
+   <property name="geometry">
+    <rect>
+     <x>930</x>
+     <y>400</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Choose</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_bmp">
+   <property name="geometry">
+    <rect>
+     <x>840</x>
+     <y>500</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>bmp</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_jpeg">
+   <property name="geometry">
+    <rect>
+     <x>930</x>
+     <y>500</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>jpeg</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_saveImageAs">
+   <property name="geometry">
+    <rect>
+     <x>840</x>
+     <y>470</y>
+     <width>91</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Save image as</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_screencast">
+   <property name="geometry">
+    <rect>
+     <x>885</x>
+     <y>540</y>
+     <width>80</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Screencast</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_modelInfo">
+   <property name="geometry">
+    <rect>
+     <x>840</x>
+     <y>610</y>
+     <width>91</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Model info</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_filename">
+   <property name="geometry">
+    <rect>
+     <x>840</x>
+     <y>650</y>
+     <width>91</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Filename</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_vertices">
+   <property name="geometry">
+    <rect>
+     <x>840</x>
+     <y>680</y>
+     <width>71</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Vertices</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_planes">
+   <property name="geometry">
+    <rect>
+     <x>840</x>
+     <y>710</y>
+     <width>71</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Planes</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_countOfVertices">
+   <property name="geometry">
+    <rect>
+     <x>930</x>
+     <y>680</y>
+     <width>71</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_countOfPlanes">
+   <property name="geometry">
+    <rect>
+     <x>930</x>
+     <y>710</y>
+     <width>71</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>0</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_filename_filename">
+   <property name="geometry">
+    <rect>
+     <x>910</x>
+     <y>650</y>
+     <width>121</width>
+     <height>20</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QWidget" name="gridLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>693</x>
+     <y>647</y>
+     <width>111</width>
+     <height>91</height>
+    </rect>
+   </property>
+   <layout class="QGridLayout" name="gridLayout_projection">
+    <item row="1" column="0">
+     <widget class="QRadioButton" name="radioButton_parallel">
+      <property name="text">
+       <string>Parallel</string>
+      </property>
+     </widget>
+    </item>
+    <item row="2" column="0">
+     <widget class="QRadioButton" name="radioButton_central">
+      <property name="text">
+       <string>Central</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QPushButton" name="pushButton_openFile">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>650</y>
+     <width>100</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Open .obj file</string>
+   </property>
+  </widget>
+  <zorder>pushButton_wheelPlus</zorder>
+  <zorder>label_Wheel</zorder>
+  <zorder>pushButton_wheelMinus</zorder>
+  <zorder>pushButton_rigth_move_minus</zorder>
+  <zorder>pushButton_rigth_move_plus</zorder>
+  <zorder>label_XTransl</zorder>
+  <zorder>label_YTransl</zorder>
+  <zorder>pushButton_left_move_minus</zorder>
+  <zorder>pushButton_left_move_plus</zorder>
+  <zorder>pushButton_z_move_minus</zorder>
+  <zorder>pushButton_z_move_plus</zorder>
+  <zorder>label_ZTransl</zorder>
+  <zorder>label_XRot</zorder>
+  <zorder>pushButton_Y_rotate_plus</zorder>
+  <zorder>label_ZRot</zorder>
+  <zorder>pushButton_Y_rotate_minus</zorder>
+  <zorder>label_YRot</zorder>
+  <zorder>pushButton_Z_rotate_plus</zorder>
+  <zorder>pushButton_Z_rotate_minus</zorder>
+  <zorder>pushButton_X_rotate_plus</zorder>
+  <zorder>pushButton_X_rotate_minus</zorder>
+  <zorder>groupBox_edges</zorder>
+  <zorder>groupBox_vertices</zorder>
+  <zorder>label_background</zorder>
+  <zorder>pushButton_chooseBackground</zorder>
+  <zorder>pushButton_bmp</zorder>
+  <zorder>pushButton_jpeg</zorder>
+  <zorder>label_saveImageAs</zorder>
+  <zorder>pushButton_screencast</zorder>
+  <zorder>label_modelInfo</zorder>
+  <zorder>label_filename</zorder>
+  <zorder>label_vertices</zorder>
+  <zorder>label_planes</zorder>
+  <zorder>label_countOfVertices</zorder>
+  <zorder>label_countOfPlanes</zorder>
+  <zorder>label_filename_filename</zorder>
+  <zorder>widget</zorder>
+  <zorder>gridLayoutWidget</zorder>
+  <zorder>pushButton_openFile</zorder>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
